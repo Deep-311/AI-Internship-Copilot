@@ -1,0 +1,11 @@
+test_id,success,expected_eligibility,actual_eligibility,eligibility_correct,expected_coverage,actual_coverage,coverage_correct,fully_correct,latency_seconds,error
+TC01,True,eligible,eligible,True,40.0,40.0,True,True,2.54,
+TC02,True,eligible,eligible,True,100.0,100.0,True,True,6.07,
+TC03,True,not_eligible,not_eligible,True,100.0,100.0,True,True,6.51,
+TC04,True,not_eligible,not_eligible,True,40.0,40.0,True,True,2.71,
+TC05,True,not_eligible,not_eligible,True,40.0,40.0,True,True,2.13,
+TC06,True,unclear,unclear,True,40.0,40.0,True,True,7.07,
+TC07,True,unclear,unclear,True,80.0,80.0,True,True,2.17,
+TC08,True,eligible,eligible,True,,,True,True,1.83,
+TC09,True,eligible,eligible,True,80.0,80.0,True,True,1.94,
+TC10,True,not_eligible,not_eligible,True,40.0,40.0,True,True,10.11,
