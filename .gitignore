@@ -1,3 +1,16 @@
 .env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
 .venv/
+venv/
 __pycache__/
+*.pyc
+*.pdf
+.vscode/
+
+dictionary_practice.py
+function_practice.py
+skill_status_practice.py
+test_real_pdf.py
